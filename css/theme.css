@@ -1,0 +1,70 @@
+/* Theme: Lao-Viet Academic Journey (navy / saffron / teal) */
+:root{--navy:#1e3a8a;--navy-deep:#0f172a;--blue:#1e3a8a;--orange:#d97706;--orange-dark:#b45309;--teal:#0d9488;
+--light:#f8fafc;--text:#334155;--muted:#64748b;--border:#e2e8f0;--radius:16px;
+--font:'Plus Jakarta Sans',system-ui,'Segoe UI',Arial,sans-serif;
+--shadow:0 1px 3px 0 rgba(15,23,42,.05),0 1px 2px -1px rgba(15,23,42,.04);
+--shadow-h:0 10px 25px -5px rgba(30,58,138,.08),0 8px 10px -6px rgba(30,58,138,.04)}
+body{background:#f8fafc;color:var(--text);font-family:var(--font)}
+h1,h2,h3{color:var(--navy-deep);font-weight:800;letter-spacing:-.02em}
+::selection{background:#f59e0b;color:#0f172a}
+/* header */
+.header{background:rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);border-bottom:1px solid var(--border);box-shadow:none}
+.header.scrolled{box-shadow:0 4px 20px rgba(15,23,42,.06)}
+.logo{color:var(--navy-deep)!important;font-weight:800}.logo span{color:var(--orange)}
+.navigation a{color:#334155!important;font-weight:600;font-size:14px}
+.navigation a::after{background:var(--orange)!important}
+.navigation a:hover,.navigation a.active{color:var(--navy)!important}
+.navigation a.nav-cta{background:var(--orange)!important;color:#fff!important;border-radius:8px;padding:9px 18px}
+.navigation a.nav-cta::after{display:none}.navigation a.nav-cta:hover{background:var(--orange-dark)!important}
+.menu-toggle{color:var(--navy-deep)!important;border-color:var(--border)!important}
+@media(max-width:900px){.navigation{background:#fff!important;border-bottom:1px solid var(--border)}}
+/* hero + banners */
+.hero{background:linear-gradient(180deg,#fff,#f2f3ff)!important;color:var(--text)}
+.hero h1{color:var(--navy-deep)!important}.hero h1 span{color:var(--orange)!important}
+.hero-description{color:var(--text)!important}
+.hero-label,.section-subtitle{display:inline-block;background:rgba(217,119,6,.12);color:var(--orange-dark)!important;
+padding:4px 12px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em}
+.hero-tags span,.profile-tags span{background:rgba(30,58,138,.08)!important;color:var(--navy)!important;border:0!important;border-radius:999px;padding:5px 14px;font-weight:600;font-size:13px}
+.hero-image img,.profile-photo img{border-radius:24px;border:3px solid var(--orange)}
+.image-caption{background:#fff!important;color:var(--navy-deep)!important;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}
+.image-caption span{color:var(--muted)!important}
+.page-banner{background:linear-gradient(180deg,#fff,#eaedff)!important;border-bottom:1px solid var(--border);color:var(--text)!important}
+.page-banner h1{color:var(--navy-deep)!important}.page-banner p:not(.section-subtitle){color:var(--muted)!important}
+.section-light{background:#fff!important}
+.stats-strip{background:#fff!important;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}
+.stat strong{color:var(--navy-deep)!important}.stat span{color:var(--muted)!important}
+/* buttons */
+.btn{border-radius:8px;font-weight:600;transition:all .15s ease}
+.btn-primary{background:var(--navy)!important;color:#fff!important;border:0}.btn-primary:hover{background:#172554!important}
+.btn-outline{background:transparent!important;color:var(--navy-deep)!important;border:1.5px solid #cbd5e1!important}
+.btn-outline:hover{background:#f1f5f9!important}
+.quote-banner .btn,.goal-banner .btn{background:var(--orange)!important}
+/* cards */
+.feature-card,.quality-card,.benefit-card,.info-card,.goal-card,.school-life-card,.plan-item,.hobby-card,.road-card,.more-card,.interest-item,.contact-form,.timeline-item,.faq details,.intro-box,.football-feature{
+background:#fff!important;border:1px solid var(--border)!important;border-top:1px solid var(--border)!important;border-radius:16px!important;box-shadow:var(--shadow)!important;transition:transform .2s,box-shadow .2s,border-color .2s}
+.feature-card:hover,.quality-card:hover,.benefit-card:hover,.info-card:hover,.goal-card:hover,.school-life-card:hover,.hobby-card:hover,.more-card:hover,.road-card:hover{
+border-color:#cbd5e1!important;box-shadow:var(--shadow-h)!important;transform:translateY(-4px)}
+.feature-icon,.info-icon{background:rgba(30,58,138,.08)!important;color:var(--navy);border-radius:12px}
+.life-number,.goal-card>span,.plan-item>span{color:var(--orange)!important}
+.big{color:var(--orange)}
+.info-card small{color:var(--muted);text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.06em}
+.text-link,.feature-card a{color:var(--navy);font-weight:700}
+.chip-row span,.tag{background:rgba(30,58,138,.08)!important;color:var(--navy)!important;border:0!important;border-radius:999px;font-weight:600;font-size:13px}
+.tag-amber{background:rgba(217,119,6,.12)!important;color:var(--orange-dark)!important}
+.theme-sport .benefit-card span,.theme-sport .hobby-icon{color:var(--teal)}
+.theme-sport .section-subtitle{background:rgba(13,148,136,.1);color:var(--teal)!important}
+/* timeline */
+.timeline{border-left:2px solid var(--border)!important}
+.timeline-item::before{background:var(--navy)!important;border-color:#fff!important}
+.timeline-item:nth-child(even)::before{background:var(--orange)!important}
+/* form */
+.contact-form input,.contact-form textarea{background:#fff;border:1px solid #cbd5e1;border-radius:8px;color:var(--navy-deep)}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--navy);outline-offset:2px}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#94a3b8}
+/* dark blocks */
+.quote-banner,.goal-banner{background:linear-gradient(135deg,var(--navy-deep),var(--navy))!important;color:#fff}
+.quote-banner p,.quote-banner span,.goal-banner h2,.goal-banner p{color:#fff!important}
+.goal-banner .section-subtitle{background:rgba(245,158,11,.2);color:#fcd34d!important}
+.footer{background:var(--navy-deep)!important;border-top:3px solid var(--orange)}
+.footer h2,.footer p,.footer a{color:#cbd5e1!important}.footer h2 span{color:var(--orange)!important}.footer a:hover{color:#fbbf24!important}
+#backToTop{background:var(--navy)!important;color:#fff!important;border-radius:12px}
